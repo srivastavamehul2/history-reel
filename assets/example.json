@@ -142,69 +142,80 @@
   {
    "id": "leaf",
    "at": "start",
-   "clip": "library/palm-leaf-sunrise.avi",
+   "prompt": "Low close view of one single ancient palm-leaf manuscript page, long and narrow like a wooden ruler, dry pale-brown, covered with tiny rows of ancient Indian handwriting, with one small round hole, resting on an old red-brick ledge in the lower half of the frame. Behind it, softly out of focus, the great courtyard of an ancient Indian university at golden sunrise, tall stepped red-brick towers, many tiny figures of monks and students walking. Warm light, floating dust.",
+   "motion": "The old palm-leaf page lies completely still on the brick ledge, its edge trembling very slightly in the breeze. Far behind it, out of focus, tiny figures of monks and students walk slowly across the sunlit courtyard, golden dust drifts through the light. Nobody touches the page. The camera glides slowly forward.",
    "gain": 1.08
   },
   {
    "id": "campus",
    "at": "A6",
-   "clip": "library/campus-dusk.avi",
+   "prompt": "Grand ancient Indian university monastery at blue dusk, eleventh century Bihar: long red-brick courtyard with rows of student cells, a tall stepped brick temple tower behind, dozens of small clay oil lamps glowing in doorways and along the steps. Seen from behind, a few travellers in simple dusty robes with cloth bundles on their backs have just arrived at the entrance and look up at it. Warm lamp haze, deep blue sky filling the top of the frame.",
+   "motion": "The travellers with bundles walk forward toward the great brick tower, step by step, robes swaying, oil lamp flames flickering along the walls. The camera slowly moves forward behind them.",
    "gain": 1.18
   },
   {
    "id": "walk",
    "at": "B",
-   "clip": "library/mountain-travellers.avi",
+   "prompt": "Two lone travellers in worn robes, seen small from behind, walk along a narrow stony mountain path high in the Himalayas at dawn, wooden pack frames with cloth bundles on their backs, walking sticks in hand, long shadows. Enormous snow peaks and deep misty valleys ahead of them, cold wind blowing dust and snow, golden first light on the summits. Ancient times, no modern objects. Vast, lonely, determined.",
+   "motion": "The two travellers walk steadily away from the camera up the stony mountain path, step by step, leaning on their sticks, robes and bundles swaying, mist drifting across the valley, sunlight glinting. The camera follows slowly behind them.",
    "gain": 1.12
   },
   {
    "id": "crowd",
    "at": "B6",
-   "clip": "library/courtyard-hundreds.avi",
+   "prompt": "Wide view from a high terrace over the huge red-brick courtyard of an ancient Indian monastery university in bright morning light, eleventh century Bihar. Hundreds of students in ochre, maroon and white robes sit in long rows on the ground around several elderly teachers, others stream in through a tall gate carrying bundles of manuscripts. Long rows of brick cells and stepped towers behind, haze, birds. Vast, alive, organised.",
+   "motion": "The huge courtyard is alive: students sitting in rows sway and turn pages, teachers gesture gently, a stream of people walks in through the gate, robes moving in the wind, birds fly across the sky, haze drifts. The camera slowly glides forward over the terrace.",
    "gain": 1.05
   },
   {
    "id": "gate",
    "at": "C",
-   "clip": "library/gate-exam.avi",
+   "prompt": "Ancient India, eleventh century, sunrise. At a tall square carved stone doorway in a massive red-brick wall, an elderly monk with a shaved head in an ochre robe sits on a low stone seat, one hand raised, questioning a nervous young pilgrim who stands before him with folded hands. The pilgrim is bare-chested and barefoot, wearing only a white cotton dhoti and a rough brown shawl, a cloth bundle tied to a stick over his shoulder. Behind him a long line of other barefoot pilgrims in simple draped ancient cotton robes waits, two of them walk away with heads bowed. Beyond the doorway, a glowing courtyard with a stepped brick tower. Strictly ancient, only draped unstitched cloth, no trousers, no shirts, no bags.",
+   "motion": "The old seated scholar speaks and gestures with his raised hand, asking a question. The young students before him listen nervously with folded hands, one shifts his feet. People behind them wait in the doorway. Robes stir in the morning breeze. The camera slowly pushes in.",
    "gain": 1.12
   },
   {
    "id": "gate2",
    "at": "C6",
-   "clip": "library/gate-rejected.avi",
+   "prompt": "Ancient India, eleventh century, sunrise. At a tall square carved stone doorway in a massive red-brick wall, an elderly monk with a shaved head in an ochre robe sits on a low stone seat, one hand raised, questioning a nervous young pilgrim who stands before him with folded hands. The pilgrim is bare-chested and barefoot, wearing only a white cotton dhoti and a rough brown shawl, a cloth bundle tied to a stick over his shoulder. Behind him a long line of other barefoot pilgrims in simple draped ancient cotton robes waits, two of them walk away with heads bowed. Beyond the doorway, a glowing courtyard with a stepped brick tower. Strictly ancient, only draped unstitched cloth, no trousers, no shirts, no bags.",
+   "motion": "The old scholar stays seated on the stone bench the whole time, calm and still, only slowly lowering his hand to his lap. The young traveller with the bundle lowers his eyes in disappointment, slowly turns his shoulders away and takes two slow steps to the right. The people in the doorway stay where they are and watch. The camera does not move. Slow, sad, quiet moment.",
    "gain": 1.12
   },
   {
    "id": "library",
    "at": "D",
-   "clip": "library/great-library.avi",
+   "prompt": "Inside the vast library of an ancient Indian university, a very tall hall of dark carved wooden shelves rising many storeys, packed to the ceiling with thousands of long narrow palm-leaf manuscripts wrapped in coloured cloth and tied with cord. Warm sunbeams fall through high arched windows, dust glows in the light. Several small monks climb ladders and read at low desks far below, showing the enormous scale. Calm, golden, breathtaking.",
+   "motion": "Golden dust drifts through the sunbeams in the immense library, a monk slowly climbs a ladder, others turn pages at low desks far below. The camera slowly rises upward along the towering shelves of manuscripts.",
    "gain": 1.18,
    "sfx": "whoosh"
   },
   {
    "id": "three",
    "at": "D3",
-   "clip": "library/three-towers-dusk.avi"
+   "prompt": "Ancient India, eleventh century, deep golden dusk. Three huge stepped red-brick monastery library towers standing side by side, each with many receding terraced storeys, carved niches and small arched doorways glowing with warm oil lamps, topped by a low ribbed brick dome. The wide brick courtyard in front is completely empty, with rows of tiny burning oil lamps along the path leading to them. Very low viewpoint, towers rising high into a soft orange and violet sky, first stars. Ancient, massive, sacred.",
+   "motion": "A calm empty evening. Only the small lamp flames flicker softly in the doorways of the three great towers and along the path, and the evening light slowly deepens. Nothing else moves, the sky is clear and empty. The camera glides slowly and smoothly forward toward the towers."
   },
   {
    "id": "night",
    "at": "E",
-   "clip": "library/ancient-city-night.avi",
+   "prompt": "Ancient Indian monastery university seen from above at deep blue night, a huge grid of red-brick courtyards, cells and stepped towers stretching to the horizon, thousands of tiny oil lamps glowing in every window and along every path, stars above, light mist. Majestic, like a city of light.",
+   "motion": "Thousands of tiny oil lamps flicker across the great monastery city at night, light mist drifts between the towers, stars twinkle. The camera glides slowly forward high above the courtyards.",
    "gain": 1.3,
    "fade": 9
   },
   {
    "id": "army",
    "at": "F",
-   "clip": "library/army-torches.avi",
+   "prompt": "Night in medieval Bihar. A long line of distant horsemen and foot soldiers carrying burning torches, only dark silhouettes against orange smoke, crossing a flat field toward a dark brick monastery tower on the horizon. Low camera, dry grass in the foreground, huge night sky with smoke. Ominous, quiet, no faces visible.",
+   "motion": "The line of horsemen with burning torches rides steadily forward from left to right, horses trotting, torch flames streaming in the wind, smoke rolling, dry grass swaying in the foreground. The camera slowly moves forward.",
    "gain": 1.5,
    "fx": "embers"
   },
   {
    "id": "shelves",
    "at": "F5",
-   "clip": "library/library-shelves-fire.avi",
+   "prompt": "Inside a vast ancient Indian monastery library at night, a tall narrow aisle between towering dark wooden shelves packed from floor to ceiling with hundreds of long narrow palm-leaf manuscripts, each a slim stack of brown leaves wrapped in cloth and tied with cord. Roaring orange fire climbs the shelves on the right side and rolls across the ceiling, burning pages fall through the air, thick smoke, glowing embers, brick floor scattered with fallen bundles. Seen from low down at the end of the aisle. Terrifying, grand scale.",
+   "motion": "The fire roars and spreads quickly up the shelves, flames rolling across the ceiling, burning manuscripts collapse and tumble from the shelves, burning pages and embers fly through the air, smoke billows. The camera slowly pushes forward into the burning aisle.",
    "fx": "fire",
    "sfx": "fire",
    "fade": 4
@@ -212,7 +223,8 @@
   {
    "id": "leaves",
    "at": "F8",
-   "clip": "library/pages-burning.avi",
+   "prompt": "Extreme close-up of a heap of long narrow old brown palm-leaf manuscript pages with rows of faded ancient handwriting, on fire: their edges glow bright orange and curl upward, blackening, small flames run along them, ash flakes and sparks lift into black darkness. Macro detail, shallow depth of field.",
+   "motion": "The flames creep along the old pages, the edges glow, blacken and curl upward, small pieces break off and lift away as glowing ash and sparks, smoke rises. The camera slowly pushes in.",
    "fx": "fire",
    "sfx": "fire",
    "gain": 1.12,
@@ -221,7 +233,8 @@
   {
    "id": "tower",
    "at": "F10",
-   "clip": "library/tower-burning.avi",
+   "prompt": "Night, ancient Bihar. A great stepped red-brick monastery library tower many storeys tall burns from inside, fire pouring out of every arched window and doorway, a huge column of smoke and sparks rising into a black sky, glowing ash falling like snow over a dark courtyard in the foreground where a few tiny silhouettes of people stand helpless. Seen from far below.",
+   "motion": "Fire surges out of the windows of the burning tower, a huge column of smoke and sparks rolls upward, glowing ash falls, the small people in the courtyard back away, part of the roof collapses in sparks. The camera slowly tilts up.",
    "fx": "fire",
    "sfx": "fire",
    "gain": 1.08,
@@ -230,7 +243,8 @@
   {
    "id": "ruins",
    "at": "G",
-   "clip": "library/nalanda-ruins.avi",
+   "prompt": "Documentary photograph of the excavated archaeological ruins of Nalanda in Bihar, India today: a large broken red-brick mound with worn stepped terraces and a wide crumbling staircase, flat and shapeless at the top, no spire, no dome, beside long rows of low roofless brick monk cells and thick broken walls, neat green lawn between them. Completely empty, no people, pale overcast evening sky, silence. Wide view.",
+   "motion": "The empty brick ruins lie silent under a pale sky, grass bends softly in the wind, clouds drift slowly, one bird crosses far away. Nobody is there. The camera slowly pulls back.",
    "gain": 1.02,
    "fx": "none",
    "sfx": "wind",
@@ -243,7 +257,8 @@
   {
    "id": "glass",
    "at": "G5",
-   "clip": "library/page-glass-case.avi",
+   "prompt": "A dim modern museum library room at night. Inside a clean glass display case on a dark table lies one single long narrow ancient palm-leaf page, pale brown, with tiny rows of old handwriting and one small round hole, lit by one soft cool spotlight. Everything around is dark and empty, faint tall bookshelves in the background, reflections on the glass. Lonely, silent.",
+   "motion": "The single old palm-leaf page lies completely still inside the glass case in the dark room, soft reflections slide slowly across the glass, dust floats in the spotlight beam. Nobody is there. The camera slowly pulls back, leaving the page small and alone in the dark.",
    "gain": 1.3,
    "fade": 16,
    "zoom": [
@@ -253,8 +268,7 @@
    "focus": [
     0.45,
     0.3
-   ],
-   "stretch": "flow"
+   ]
   }
  ],
  "titles": [
