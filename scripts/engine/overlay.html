@@ -1,0 +1,24 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:Fr;src:url(fonts/fraunces.ttf);font-weight:100 900}@font-face{font-family:Manrope;src:url(fonts/manrope.woff2);font-weight:200 800}</style><body><script>
+// captions and titles, drawn from data/caps.json. Safe zone: nothing important right of x=905 below y=820, or below y=1600 (YouTube's buttons and text)
+const W=1080,H=1920,CX=540,cv=document.createElement('canvas');cv.width=W;cv.height=H;const x=cv.getContext('2d',{willReadFrequently:true});let D;
+const cl=v=>Math.max(0,Math.min(1,v)),ss=(a,b,v)=>{v=cl((v-a)/(b-a));return v*v*(3-2*v)},ez=v=>1-Math.pow(1-cl(v),3),IO=(t,p,q,f=.22)=>ss(p-.05,p+f,t)*(1-ss(q-f,q,t));
+const C={g:'#FFC86B',f:'#FF7A3C',i:'#BFD6F5',w:'#FFF6E6'},col=(n,d)=>C[{gold:'g',fire:'f',ice:'i',white:'w'}[n]||d||'w'];
+const fr=(s,w=900)=>{x.font=`${w} ${s}px Fr`;x.letterSpacing=(-s*.012)+'px';x.wordSpacing=(s*.09)+'px'},mn=(s,w=700,l=.08)=>{x.font=`${w} ${s}px Manrope`;x.letterSpacing=(s*l)+'px';x.wordSpacing='0px'};
+function txt(s,px,py,c,a,glow=0,blur=0){x.save();x.globalAlpha=a;if(blur>.3)x.filter=`blur(${blur}px)`;x.shadowColor='rgba(0,0,0,.85)';x.shadowBlur=26;x.shadowOffsetY=3;x.fillStyle=c;x.fillText(s,px,py);x.shadowOffsetY=0;x.shadowBlur=10;x.fillText(s,px,py);if(glow){x.shadowColor=c;x.shadowBlur=glow;x.globalAlpha=a*.8;x.fillText(s,px,py)}x.restore()}
+function big(s,y,size,c,a,max=860,glow=20){fr(size);x.textAlign='center';const f=Math.min(1,max/x.measureText(s).width);x.save();x.translate(CX,y);x.scale(f,f);txt(s,0,0,c,a,glow);x.restore()}
+function lab(s,y,size,c,a,l=.08,max=880){mn(size,700,l);x.textAlign='center';const f=Math.min(1,max/x.measureText(s).width);x.save();x.translate(CX,y);x.scale(f,f);txt(s,0,0,c,a);x.restore()}
+function band(y,h,a){if(a<=.01)return;const g=x.createLinearGradient(0,y-h,0,y+h);for(let i=0;i<=8;i++){const u=i/8*2-1;g.addColorStop(i/8,`rgba(7,4,2,${a*Math.pow(1-u*u,1.6)})`)}x.fillStyle=g;x.fillRect(0,y-h,W,2*h)}
+function draw(t){x.clearRect(0,0,W,H);x.textBaseline='middle';const T=D.total,he=D.hookend,early=t<Math.min(6,T/2);
+ const lead=ss(T-.46,T-.02,t),hk=early?1-ss(he-.12,he+.08,t):lead; // the hook title is already back on screen when the Short loops
+ band(430,330,.60*hk);for(const q of D.titles)band(385,265,.60*IO(t,q.s,q.e));const c=D.caps.find(c=>t>=c.s&&t<c.e);
+ for(const c of D.caps)band(c.y+8,250,.60*ss(c.s-.1,c.s+.2,t)*(1-ss(c.e-.05,c.e+.25,t)));band(110,110,.45);
+ if(D.handle){mn(22,700,.02);x.textAlign='left';txt(D.handle,D.logo?120:56,118,'#fff',.62);if(D.logo){x.save();x.globalAlpha=.62;x.translate(56,92);x.scale(.51,.51);for(const q of D.logo){x.fillStyle=q.fill;x.fill(new Path2D(q.d))}x.restore()}}
+ if(hk>0){const h=D.hook;if(h.top)lab(h.top,300,46,C.w,hk*.96,.10);big(h.big,420,190,C.g,hk,900,30);if(h.bottom)lab(h.bottom,530,46,C.w,hk*.96,.10);if(h.sub&&early){const b=ss(.45,.75,t)*hk;big(h.sub,660,92,C.w,b,820,0)}}
+ for(const q of D.titles){const a=IO(t,q.s,q.e);if(a<=0)continue;
+  if(q.type==='versus'){q.rows.forEach((r,i)=>{const k=i?ss((q.s2??q.s+.5)-.05,(q.s2??q.s+.5)+.25,t):1;if(k<=0)return;mn(42,700,.12);x.textAlign='left';txt(r[0],150,330+148*i,C.w,a*k*.95);mn(104,800,.02);x.textAlign='right';txt(r[1],930,334+148*i,C[i?'i':'g'],a*k,14)});if(q.small)lab(q.small,590,34,C.w,a*.92)}
+  else if(q.type==='count'){const k=cl((t-q.s-.05)/Math.max(.3,q.e-q.s-.4)),n=Math.round((q.from??1)+(q.to-(q.from??1))*k);big((q.prefix||'')+n+(q.suffix||''),330,176,col(q.color),a,860,0);if(q.small)lab(q.small,450,38,C.w,a*.95)}
+  else{if(q.top)lab(q.top,216,38,C.w,a*.94,.12);if(q.big)big(q.big,q.top?330:335,q.size||166,col(q.color,'g'),a);if(q.small)lab(q.small,q.big?450:350,q.big?38:46,C.w,a*.95)}}
+ if(c){const L=c.lines,z=c.z,lh=z*1.10,cc=c.y>900?486:CX,mw=c.y>900?790:900,y0=c.y-(L.length-1)*lh/2,out=cl((c.e-t)/.10);L.forEach((ws,li)=>{fr(z,820);const gap=z*.24,w=ws.map(q=>x.measureText(q.w).width),tot=w.reduce((a,b)=>a+b,0)+gap*(ws.length-1),f=Math.min(1,mw/tot);let px=cc-tot*f/2;ws.forEach((q,i)=>{const k=(t-q.t+.06)/.22;if(k>0){const e=ez(k);x.save();x.textAlign='center';x.translate(px+w[i]*f/2,y0+li*lh+22*(1-e));x.scale(f*(1+.05*(1-e)),f*(1+.05*(1-e)));txt(q.w,0,0,C[q.c]||C.w,e*out,q.c?26:0,(1-e)*7);x.restore()}px+=(w[i]+gap)*f})})}}
+window.ready=(async()=>{D=await(await fetch('data/caps.json?'+Math.random())).json();await Promise.all(['900 200px Fr','820 90px Fr','700 38px Manrope','800 104px Manrope'].map(f=>document.fonts.load(f,'Aa1')));await document.fonts.ready})();
+window.E={async clip(id,f0,f1){let pend;for(let f=f0;f<f1;f++){draw(f/30);const d=x.getImageData(0,0,W,H).data;if(pend)await pend;pend=fetch('/frame?i='+f,{method:'POST',body:d})}await pend;return f1-f0}};
+</script></body>

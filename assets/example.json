@@ -1,0 +1,332 @@
+{
+ "title": "Nalanda ka ek panna",
+ "voice": "Nivedita",
+ "hook": {
+  "top": "MAIN NALANDA KA",
+  "big": "EK PANNA",
+  "bottom": "HOON",
+  "sub": "900 saal purana"
+ },
+ "gap": 0.28,
+ "passages": [
+  [
+   "A",
+   "B"
+  ],
+  [
+   "C",
+   "D"
+  ],
+  [
+   "E",
+   "F"
+  ],
+  [
+   "G"
+  ]
+ ],
+ "lines": [
+  {
+   "id": "A",
+   "mood": "calm",
+   "hi": "मैं, नालंदा का एक पन्ना हूँ। मैंने नालंदा को देखा है।",
+   "caps": [
+    [
+     "Maine Nalanda ko@6",
+     "*dekha hai.*@9"
+    ]
+   ]
+  },
+  {
+   "id": "B",
+   "mood": "wonder",
+   "hi": "यहाँ चीन, कोरिया, तिब्बत तक से, हज़ारों लोग पढ़ने आते थे।",
+   "caps": [
+    {
+     "rows": [
+      "Yahan China, Korea,@0",
+      "Tibet tak se,@3"
+     ],
+     "y": 1560
+    },
+    [
+     "*hazaaron log*@6",
+     "padhne aate the.@8"
+    ]
+   ]
+  },
+  {
+   "id": "C",
+   "mood": "tension",
+   "hi": "गेट पर ही इम्तिहान होता था। दस में से, दो-तीन ही अंदर जाते थे।",
+   "caps": [
+    [
+     "Gate par hi@0",
+     "*imtihaan hota tha.*@3"
+    ],
+    [
+     "Das mein se do-teen hi@6",
+     "andar jaate the.@12"
+    ]
+   ]
+  },
+  {
+   "id": "D",
+   "mood": "triumph",
+   "hi": "लाइब्रेरी इतनी बड़ी, कि तीन इमारतें लगती थीं।",
+   "caps": [
+    [
+     "*Library itni badi,*@0"
+    ],
+    [
+     "ki teen imaaratein@3",
+     "lagti thin.@6"
+    ]
+   ]
+  },
+  {
+   "id": "E",
+   "mood": "triumph",
+   "hi": "ऑक्सफ़ोर्ड से भी, छह सौ साल पुराना था, मेरा नालंदा।",
+   "gap": 0.34,
+   "caps": [
+    [
+     "Oxford se bhi@0",
+     "*600 saal purana tha,*@3"
+    ],
+    [
+     "*mera Nalanda.*@8"
+    ]
+   ]
+  },
+  {
+   "id": "F",
+   "mood": "danger",
+   "hi": "फिर, ख़िलजी की फ़ौज आई। कहते हैं, लाइब्रेरी तीन महीने तक जलती रही।",
+   "gap": 0.42,
+   "caps": [
+    {
+     "rows": [
+      "Phir, Khilji ki@0",
+      "!fauj aayi.!@3"
+     ],
+     "y": 930
+    },
+    [
+     "Kehte hain,@5",
+     "!library!@7"
+    ],
+    [
+     "teen mahine tak@8",
+     "!jalti rahi.!@11"
+    ]
+   ]
+  },
+  {
+   "id": "G",
+   "mood": "loss",
+   "hi": "आज, वहाँ सिर्फ़ खंडहर है। और मैं... ऑक्सफ़ोर्ड में हूँ।",
+   "caps": [
+    [
+     "Aaj, wahan sirf@0",
+     "~khandhar hai.~@3"
+    ],
+    [
+     "Aur main…@5",
+     "*Oxford mein hoon.*@7"
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "leaf",
+   "at": "start",
+   "clip": "library/palm-leaf-sunrise.avi",
+   "gain": 1.08
+  },
+  {
+   "id": "campus",
+   "at": "A6",
+   "clip": "library/campus-dusk.avi",
+   "gain": 1.18
+  },
+  {
+   "id": "walk",
+   "at": "B",
+   "clip": "library/mountain-travellers.avi",
+   "gain": 1.12
+  },
+  {
+   "id": "crowd",
+   "at": "B6",
+   "clip": "library/courtyard-hundreds.avi",
+   "gain": 1.05
+  },
+  {
+   "id": "gate",
+   "at": "C",
+   "clip": "library/gate-exam.avi",
+   "gain": 1.12
+  },
+  {
+   "id": "gate2",
+   "at": "C6",
+   "clip": "library/gate-rejected.avi",
+   "gain": 1.12
+  },
+  {
+   "id": "library",
+   "at": "D",
+   "clip": "library/great-library.avi",
+   "gain": 1.18,
+   "sfx": "whoosh"
+  },
+  {
+   "id": "three",
+   "at": "D3",
+   "clip": "library/three-towers-dusk.avi"
+  },
+  {
+   "id": "night",
+   "at": "E",
+   "clip": "library/ancient-city-night.avi",
+   "gain": 1.3,
+   "fade": 9
+  },
+  {
+   "id": "army",
+   "at": "F",
+   "clip": "library/army-torches.avi",
+   "gain": 1.5,
+   "fx": "embers"
+  },
+  {
+   "id": "shelves",
+   "at": "F5",
+   "clip": "library/library-shelves-fire.avi",
+   "fx": "fire",
+   "sfx": "fire",
+   "fade": 4
+  },
+  {
+   "id": "leaves",
+   "at": "F8",
+   "clip": "library/pages-burning.avi",
+   "fx": "fire",
+   "sfx": "fire",
+   "gain": 1.12,
+   "fade": 4
+  },
+  {
+   "id": "tower",
+   "at": "F10",
+   "clip": "library/tower-burning.avi",
+   "fx": "fire",
+   "sfx": "fire",
+   "gain": 1.08,
+   "fade": 4
+  },
+  {
+   "id": "ruins",
+   "at": "G",
+   "clip": "library/nalanda-ruins.avi",
+   "gain": 1.02,
+   "fx": "none",
+   "sfx": "wind",
+   "fade": 16,
+   "zoom": [
+    1.06,
+    1.0
+   ]
+  },
+  {
+   "id": "glass",
+   "at": "G5",
+   "clip": "library/page-glass-case.avi",
+   "gain": 1.3,
+   "fade": 16,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "focus": [
+    0.45,
+    0.3
+   ],
+   "stretch": "flow"
+  }
+ ],
+ "titles": [
+  {
+   "at": "A6+0.0",
+   "until": "B",
+   "big": "NALANDA",
+   "small": "BIHAR KI PRACHEEN UNIVERSITY"
+  },
+  {
+   "at": "B",
+   "until": "B6-0.1",
+   "small": "CHINA · KOREA · TIBET"
+  },
+  {
+   "at": "C6",
+   "until": "D",
+   "big": "10 mein se 2-3",
+   "small": "BAAKI GATE SE HI WAAPAS"
+  },
+  {
+   "at": "D3",
+   "until": "E",
+   "big": "3 imaaratein",
+   "small": "TIBETI PARAMPARA KE ANUSAAR"
+  },
+  {
+   "type": "versus",
+   "at": "E3-0.3",
+   "second": "E3+0.1",
+   "until": "F-0.1",
+   "rows": [
+    [
+     "NALANDA",
+     "427"
+    ],
+    [
+     "OXFORD",
+     "1096"
+    ]
+   ],
+   "small": "SHURUAAT, LAGBHAG (SAN)"
+  },
+  {
+   "at": "F",
+   "until": "F5-0.1",
+   "big": "SAN 1200",
+   "small": "KE AASPAAS",
+   "color": "white"
+  },
+  {
+   "type": "count",
+   "at": "F5+0.1",
+   "until": "G-0.1",
+   "prefix": "Din ",
+   "to": 90,
+   "small": "KEHTE HAIN, 3 MAHINE JALI"
+  },
+  {
+   "at": "G+0.15",
+   "until": "G5-0.1",
+   "big": "NALANDA",
+   "small": "AAJ",
+   "color": "white"
+  },
+  {
+   "at": "G7",
+   "until": "G.end+0.8",
+   "top": "BODLEIAN LIBRARY",
+   "big": "OXFORD",
+   "small": "GHAR SE 7,500 KM DOOR",
+   "color": "white"
+  }
+ ]
+}
